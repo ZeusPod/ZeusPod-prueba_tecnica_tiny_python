@@ -1,0 +1,97 @@
+[
+    {
+        "event_id": "evt_001",
+        "user_id": "u_1",
+        "event_type": "product_view",
+        "product_id": "p_10",
+        "timestamp": "2026-05-03T10:00:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_002",
+        "user_id": "u_1",
+        "event_type": "add_to_cart",
+        "product_id": "p_10",
+        "timestamp": "2026-05-03T10:05:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_003",
+        "user_id": "u_1",
+        "event_type": "purchase",
+        "product_id": "p_10",
+        "timestamp": "2026-05-03T10:10:00Z",
+        "price": 49.99,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_004",
+        "user_id": "u_2",
+        "event_type": "product_view",
+        "product_id": "p_20",
+        "timestamp": "2026-05-03T11:00:00Z",
+        "price": 0,
+        "country": "MX"
+    },
+    {
+        "event_id": "evt_005",
+        "user_id": "u_3",
+        "event_type": "product_view",
+        "product_id": "p_10",
+        "timestamp": "2026-05-04T09:00:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_006",
+        "user_id": "u_3",
+        "event_type": "purchase",
+        "product_id": "p_10",
+        "timestamp": "2026-05-04T09:30:00Z",
+        "price": 99.0,
+        "country": "CR"
+    },
+    {
+        "event_id": "",
+        "user_id": "u_4",
+        "event_type": "product_view",
+        "timestamp": "2026-05-03T08:00:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_007",
+        "user_id": "",
+        "event_type": "add_to_cart",
+        "timestamp": "2026-05-03T08:00:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_008",
+        "user_id": "u_5",
+        "event_type": "checkout",
+        "timestamp": "2026-05-03T08:00:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_009",
+        "user_id": "u_6",
+        "event_type": "purchase",
+        "timestamp": "2026-05-03T08:00:00Z",
+        "price": 0,
+        "country": "CR"
+    },
+    {
+        "event_id": "evt_001",
+        "user_id": "u_1",
+        "event_type": "product_view",
+        "product_id": "p_10",
+        "timestamp": "2026-05-03T10:00:00Z",
+        "price": 0,
+        "country": "CR"
+    }
+]
